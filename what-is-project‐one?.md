@@ -1,4 +1,4 @@
-# what is project?
+# what is project-one?
 > project-one is my project so if you not installed , I will kill you , ok
 
 1. ex project-one :
